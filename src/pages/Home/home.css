@@ -1,0 +1,103 @@
+main {
+  background-color: #131314;
+  padding-top: 20px;
+}
+main > .container {
+  background-color: #13131438;
+}
+main > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+main > div > article {
+  display: flex;
+  flex-direction: column;
+  width: calc((100% - 40px) / 5);
+  height: 320px;
+  border: 6px solid lightgray;
+
+  border-radius: 7px;
+}
+
+.image-container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border: 2px solid grey;
+  border-radius: 5px;
+}
+
+main > div > article {
+  background-color: rgba(161, 146, 150, 0.559);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  user-select: none;
+}
+
+main > div > article > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.image-container {
+  padding: 10px;
+  height: 220px;
+  width: 220px;
+}
+
+.character-name {
+  font-family: "Bangers", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  text-align: center;
+  color: white;
+}
+
+.character-description {
+  text-align: center;
+}
+
+.character-name-bloc {
+  background-color: rgba(255, 255, 255, 0.285);
+  margin: 0 10px;
+  border-radius: 25px;
+  padding: 3px 0;
+}
+
+.description-bloc {
+  background-color: rgba(250, 235, 215, 0.21);
+  margin: 10px 10px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 5px;
+}
+
+.hidden {
+  display: hidden;
+}
+
+.card-footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 0 10px;
+}
+
+.icon {
+  color: rgba(255, 255, 255, 0.219);
+  font-size: 30px;
+}
+
+.icon:hover {
+  color: white;
+}

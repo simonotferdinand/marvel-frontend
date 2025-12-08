@@ -1,0 +1,19 @@
+h3 {
+  color: antiquewhite;
+  font-family: "Bangers", system-ui;
+  align-self: center;
+  font-size: 36px;
+}
+
+.comicsbycharacter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.comicsbycharacter > div {
+  display: flex;
+  flex-wrap: wrap;
+}
